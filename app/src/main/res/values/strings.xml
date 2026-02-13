@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pushpa2</string>
+    <string name="welcome_message">Welcome to Pushpa2!</string>
+    <string name="instruction">Please follow the instructions below.</string>
+    <string name="current_language">Current Language: English</string>
+    <string name="change_language">Change Language</string>
+</resources>
